@@ -1,9 +1,6 @@
 services:
   fluidd:
-    image: 
-cadriel/fluidd
-:
-v1.23.3
+    image: cadriel/fluidd:v1.23.3
     restart: unless-stopped
     environment:
       TZ: Asia/Shanghai
